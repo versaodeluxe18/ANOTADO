@@ -8,6 +8,10 @@
     {
       "id": "comunidade-anotado",
       "manifest": "https://raw.githubusercontent.com/versaodeluxe18/ANOTADO/refs/heads/main/plugin-store/comunidade-anotado/manifest.json"
+    },
+    {
+      "id": "modo-desenvolvedor",
+      "manifest": "https://raw.githubusercontent.com/versaodeluxe18/ANOTADO/refs/heads/main/plugin-store/modo-desenvolvedor/manifest.json"
     }
   ]
 }
