@@ -6,7 +6,7 @@ function mount(container) {
  if(!container||typeof container.appendChild!=='function') throw new TypeError('O Modo Desenvolvedor precisa de um elemento HTML como contêiner.');
  const old=mountedInstances.get(container); if(old) old();
  const panel=document.createElement('section'); panel.className='anotado-dev-mode';
- panel.innerHTML=\`
+ panel.innerHTML=`
  <style>
  .anotado-dev-mode{width:100%;max-width:760px;margin:0 auto;color:#191c1e;font:13px/1.5 Inter,system-ui,sans-serif}.anotado-dev-mode *{box-sizing:border-box}
  .anotado-dev-mode .adm-shell{display:grid;gap:12px}.anotado-dev-mode .adm-heading{display:flex;align-items:center;justify-content:space-between}
@@ -28,7 +28,7 @@ function mount(container) {
  <div class="adm-label"><span>CONSOLE</span><span data-role="status">Pronto</span></div>
  <div class="adm-output" data-role="output" role="log" aria-live="polite"></div>
  <p class="adm-foot">O rascunho fica salvo somente neste navegador. Recarregar a página não reverte mudanças já persistidas pelo código.</p>
- </div>\`;
+ </div>`;
  container.appendChild(panel);
  const editor=panel.querySelector('#adm-editor'), output=panel.querySelector('[data-role="output"]'), status=panel.querySelector('[data-role="status"]'), count=panel.querySelector('[data-role="count"]');
  const example=['// Exemplo: crie um elemento temporário na página.','const aviso = document.createElement("div");','aviso.textContent = "Olá! Meu primeiro teste no ANOTADO.";','aviso.style.cssText = "position:fixed;bottom:20px;right:20px;z-index:99999;padding:14px 18px;background:#141b2b;color:white;border-radius:10px;font:13px sans-serif;";','document.body.appendChild(aviso);','','// Depois, remova o elemento: aviso.remove();'].join('\n');
