@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "modo-desenvolvedor",
+  "name": "Modo Desenvolvedor",
+  "version": "1.0.0",
+  "description": "Editor JavaScript para escrever, executar e testar códigos e protótipos de extensões diretamente na página do ANOTADO.",
+  "author": "W. F. Fukuta — Versão Deluxe",
+  "category": "desenvolvimento",
+  "tags": [
+    "desenvolvimento",
+    "javascript",
+    "editor",
+    "testes",
+    "extensões"
+  ],
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiMxNDFiMmIiLz48cGF0aCBkPSJtMjMgMTktMTMgMTMgMTMgMTNNNDEgMTlsMTMgMTMtMTMgMTNNMzYgMTQgMjggNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
+  "apiVersion": "2.0.0",
+  "minAppVersion": "2.0.0",
+  "entry": "script.js",
+  "readme": "README.md",
+  "permissions": []
+}
