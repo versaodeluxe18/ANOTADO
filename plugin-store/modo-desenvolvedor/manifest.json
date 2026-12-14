@@ -2,7 +2,7 @@
   "manifestVersion": 1,
   "id": "modo-desenvolvedor",
   "name": "Modo Desenvolvedor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Editor JavaScript para escrever, executar e testar códigos e protótipos de extensões diretamente na página do ANOTADO.",
   "author": "W. F. Fukuta — Versão Deluxe",
   "category": "desenvolvimento",
